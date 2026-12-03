@@ -350,7 +350,7 @@ Performance
 Migrations
 
 - [yandex/pgmigrate](https://github.com/yandex/pgmigrate): Simple tool to evolve PostgreSQL schema easily.
-- [supabase/pg-delta](https://github.com/supabase/pg-delta): Postgres migrations made easy
+- [gh:supabase/pg-toolbelt](https://github.com/supabase/pg-toolbelt): Postgres migrations made easy
 - [xataio/pgroll](https://github.com/xataio/pgroll): PostgreSQL zero-downtime migrations made easy <https://www.xata.io>
 
 ### SQLite

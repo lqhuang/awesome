@@ -318,6 +318,12 @@ General problems
 - [cubed-dev/cubed](https://github.com/cubed-dev/cubed): Scalable array processing with bounded memory <https://cubed-dev.github.io/cubed/>
 - [NVIDIA/NVSHMEM](https://github.com/NVIDIA/NVSHMEM): NVIDIA NVSHMEM is a parallel programming interface for NVIDIA GPUs based on OpenSHMEM. NVSHMEM can significantly reduce multi-process communication and coordination overheads by allowing programmers to perform one-sided communication from within CUDA kernels and on CUDA streams.
 
+### Formal Verification for GPU Kernels
+
+- [gh:TensorLean/TensorLean](https://github.com/TensorLean/TensorLean): Formal verification framework for NVIDIA GPU kernels at the PTX level. <https://tensorlean.ai>
+- [gh:hao-ai-lab/vstack](https://github.com/hao-ai-lab/vstack): Formal verification workflow and skill stack for coding agents (TLA+, Z3, Apalache, TLAPS)
+- [gh:mlc-ai/tx-verify](https://github.com/mlc-ai/tx-verify): TxVerify verifies compiled production GPU kernels by splitting the conditions a proof rests on into two parts.
+
 ## Specific Topics
 
 ## FAIR specialist
@@ -398,6 +404,7 @@ JAX Special
 - [NVIDIA/jaxpp](https://github.com/NVIDIA/jaxpp): JaxPP is a library for JAX that enables flexible MPMD pipeline parallelism for large-scale LLM training
 - [NVIDIA/maxtext-jaxpp](https://github.com/NVIDIA/maxtext-jaxpp): Showcase JaxPP with MaxText
 - [google/tunix](https://github.com/google/tunix): A JAX-native LLM Post-Training Library
+- [gh:jla-org/jax-linear-attention](https://github.com/jla-org/jax-linear-attention): Fast linear-attention, SSM and attention kernels (Pallas Mosaic GPU) and a training stack for JAX on NVIDIA Hopper <https://pypi.org/project/jax-linear-attention/>
 
 ## Jax ecology
 
@@ -677,5 +684,4 @@ mujoco
 - [pierrot-lc/jax-gnn](https://github.com/pierrot-lc/jax-gnn): GNN implemented using JAX and Equinox <https://pierrot-lc.dev/posts/2024-09-02_jax-gnn/>
 - [karpathy/nanochat](https://github.com/karpathy/nanochat): The best ChatGPT that $100 can buy.
 - [gh:karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero): Neural Networks: Zero to Hero
-
-- [gh:jla-org/jax-linear-attention](https://github.com/jla-org/jax-linear-attention): Fast linear-attention, SSM and attention kernels (Pallas Mosaic GPU) and a training stack for JAX on NVIDIA Hopper <https://pypi.org/project/jax-linear-attention/>
+- [gh:Vaibhaav-Tiwari/deepseek-v3-jax](https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax): DeepSeek V3 (MLA, DeepSeekMoE, aux-loss-free balancing, MTP) in ~200 lines of pure JAX, trained on a MacBook Air. <https://vaibhaav.in/writing/deepseek-v3-jax/>

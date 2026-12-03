@@ -294,6 +294,7 @@
   - [ConnectRPC: Where is it now?](https://kmcd.dev/posts/connectrpc-where-is-it-now/): Reflecting on two years of ConnectRPC: How it evolved from a gRPC alternative to a complete API ecosystem.
 - [gh:anthropics/connect-rust](https://github.com/anthropics/connect-rust): An implementation of the ConnectRPC protocol for Rust
 - [gh:LesnyRumcajs/grpc_bench](https://github.com/LesnyRumcajs/grpc_bench): Various gRPC benchmarks
+- [gh:eclipse-iceoryx/iceoryx2](https://github.com/eclipse-iceoryx/iceoryx2): Eclipse iceoryx2™ - the true zero-copy data plane <https://iceoryx.io/>
 
 ## Serverless
 

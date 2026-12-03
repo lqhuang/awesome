@@ -64,6 +64,7 @@ Direct GUI
 - [gh:ppmpreetham/BUI](https://github.com/ppmpreetham/BUI): Blender's GPU Accelerated UI, Decoupled from it's original codebase. Supports Rust, Python, JS, React, C & C++. Twice as good as GPUI <https://bui.preetham.top>
 - [gh:litehtml/litehtml](https://github.com/litehtml/litehtml): Fast and lightweight HTML/CSS rendering engine <http://www.litehtml.com/>
 - [gh:TelegramMessenger/twidget](https://github.com/TelegramMessenger/twidget): Native renderers for Telegram's HTML widgets, built on a heavily optimized fork of litehtml.
+- [gh:longbridge/nsh](https://github.com/longbridge/nsh): Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. <https://nsh.dev>
 
 ## React Native (cross platforms)
 

@@ -727,6 +727,7 @@ Concrete animations
 - [gh:danielwh2/cube-motion](https://github.com/danielwh2/cube-motion): Four motions, no dials. Every duration, curve and distance is already decided, so the only thing left to choose is which element moves. <https://www.cube-motion.dev/>
 - [gh:JaceThings/Lisse](https://github.com/JaceThings/Lisse): Smooth-corner SVG primitives for React, Vue, Svelte, and Octane. Pixel-perfect Figma squircles + three other corner curves. <https://corne.rs>
 - [gh:raphaelsalaja/motion-blur](https://github.com/raphaelsalaja/motion-blur): Motion blur for moving DOM elements, sized from speed, frame time and shutter angle. <https://raphaelsalaja.com/work/motion-blur>
+- [gh:rudrodip/theme-toggle-effect](https://github.com/rudrodip/theme-toggle-effect): theme toggle effect using view transitions api <https://theme-toggle.rdsx.dev>
 
 Text
 
@@ -960,7 +961,7 @@ Liquid Glass
 - [Hugeicons](https://hugeicons.com/): Explore the world's most complete icon library: 40,000+ icons, 9 unique styles, and 59 categories. Perfect for UI/UX designers, developers, and creators using Figma, React, Flutter, and more.
 - https://icons8.com/icons/sf-regular
 - [basmilius/weather-icons](https://github.com/basmilius/weather-icons): Free to use animated weather icons. <https://meteocons.com>
-- [gh:humation-labs/humation](https://github.com/humation-labs/humation): Hand-drawn kawaii avatar engine for your app. No AI, no API calls.
+- [gh:humation-labs/humation](https://github.com/humation-labs/humation): Hand-drawn kawaii avatar engine for your app. No AI, no API calls. <https://humation.app/>
 - [gh:cossistantcom/cossistant](https://github.com/cossistantcom/cossistant): Open-source, customer support platform with fully customizable AI support agents for developers / startups shipping SaaS. <https://cossistant.com>
 - [The Noun Project](https://thenounproject.com/): Free Icons and Stock Photos, Made by Humans
 - [gh:SanKyu-Lab/circle-flags-ui](https://github.com/SanKyu-Lab/circle-flags-ui): 📦 400+ circular SVG flags for React, Vue 3, and Solid.js — tree-shakeable, TypeScript-ready, SSR-friendly. <https://react-circle-flags.js.org/>
@@ -1020,6 +1021,7 @@ Libraries
 - [gh:vercel-labs/vgpu](https://github.com/vercel-labs/vgpu): Modular cross-runtime WebGPU library for shaders, 3D scenes, GPU tensors, neural networks, and math viz <https://vgpu.labs.vercel.dev>
 - [gh:meshy-dev/ThreeRT](https://github.com/meshy-dev/ThreeRT): Hardware ray-traced three.js: a real-time path tracer behind a three.js-style API. Rust + wgpu engine, TypeScript scene and gameplay packages. <https://threert.dev>
 - [Sketchfab - The best 3D viewer on the web](https://sketchfab.com/): With a community of over one million creators, we are the world’s largest platform to publish, share, and discover 3D content on web, mobile, AR, and VR.
+- [smoothstep.io - animation toolkit](https://smoothstep.io/): Make mathematical animations in your browser, with GLSL shaders and JavaScript.
 
 Shaders
 
@@ -1035,6 +1037,8 @@ Shaders
 Study cases
 
 - [gh:nagix/mini-tokyo-3d](https://github.com/nagix/mini-tokyo-3d): A real-time 3D digital map of Tokyo's public transport system <https://minitokyo3d.com>
+- [Isometric SF — Justin Chavez](https://www.justinchavez.com/blog/isometric-sf/): A map of the Bay Area you can glide through, search, and share.
+- [gh:thecuvii/solaris](https://github.com/thecuvii/solaris): <https://solaris.cuvii.dev> React components for rendering the solar system with physically styled shader effects.
 
 ### Canvas
 
@@ -1055,6 +1059,7 @@ Study cases
 - [gh:phaserjs/phaser](https://github.com/phaserjs/phaser): Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering. <https://phaser.io>
 - [gh:darkroomengineering/elastica](https://github.com/darkroomengineering/elastica): Physics engine for 2D rigid body collisions with React bindings. <https://elastica.darkroom.engineering>
 - 🌟 [liabru/matter-js](https://github.com/liabru/matter-js): a 2D rigid body physics engine for the web ▲● ■
+- [gh:mourner/flatbush](https://github.com/mourner/flatbush): A very fast static spatial index for 2D points and rectangles in JavaScript 🌱
 
 ### PWA
 

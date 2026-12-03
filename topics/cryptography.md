@@ -29,9 +29,10 @@
 - [gh:gchq/CyberChef](https://github.com/gchq/CyberChef): The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis <https://gchq.github.io/CyberChef>
 - [gh:openxpki/openxpki](https://github.com/openxpki/openxpki): OpenXPKI Code <http://www.openxpki.org>
 - [gh:openca/libpki](https://github.com/openca/libpki): Easy-to-use high-level library for PKI-enabled applications
-- 🌟 [gh:jedisct1/minisign](https://github.com/jedisct1/minisign): A dead simple tool to sign files and verify digital signatures. <https://jedisct1.github.io/minisign/>
+- [gh:jedisct1/minisign](https://github.com/jedisct1/minisign): A dead simple tool to sign files and verify digital signatures. <https://jedisct1.github.io/minisign/>
 - [gh:anchordotdev/cli](https://github.com/anchordotdev/cli): `anchor` provides a command line interface for the Anchor.dev certificate management platform.
 - [gh:FiloSottile/age](https://github.com/FiloSottile/age): A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability. <https://age-encryption.org>
+  - [gh:FiloSottile/typage](https://github.com/FiloSottile/typage): A TypeScript implementation of the age file encryption format, available as an npm package or as a bundled .js file.
 - [gh:slok/agebox](https://github.com/slok/agebox): Age based repository file encryption gitops tool
 - [gh:jedisct1/encpipe](https://github.com/jedisct1/encpipe): The dum^H^H^Hsimplest encryption tool in the world.
 - 🌟 [gh:python-trio/trustme](https://github.com/python-trio/trustme): #1 quality TLS certs while you wait, for the discerning tester <https://trustme.rtfd.io>
@@ -128,3 +129,5 @@
 - [gh:certhub/certhub](https://github.com/certhub/certhub): Centralized certificate management the unix way <https://certhub.io/>
 - [gh:certbot/certbot](https://github.com/certbot/certbot): Certbot is EFF's tool to obtain certs from Let's Encrypt and (optionally) auto-enable HTTPS on your server. It can also act as a client for any other CA that uses the ACME protocol.
 - [go-acme/lego](https://github.com/go-acme/lego): Let's Encrypt/ACME client and library written in Go <https://go-acme.github.io/lego/>
+- [gh:certifi/python-certifi](https://github.com/certifi/python-certifi): (Python Distribution) A carefully curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts.
+  - [Trust Database for Humans — certifi v0.0.1 documentation](https://certifiio.readthedocs.io/en/latest/): no description found

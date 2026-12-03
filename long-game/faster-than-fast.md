@@ -93,6 +93,7 @@ yyjson
   - [aldanor/fast-float-rust](https://github.com/aldanor/fast-float-rust): Super-fast float parser in Rust (now part of Rust core) <https://docs.rs/fast-float>
 - [fast-pack/FastPFOR](https://github.com/fast-pack/FastPFOR): The FastPFOR C++ library: Fast integer compression
 - [fast-pack/JavaFastPFOR](https://github.com/fast-pack/JavaFastPFOR): A simple integer compression library in Java
+- [gh:lemire/fastrange](https://github.com/lemire/fastrange): A fast alternative to the modulo reduction
 
 ## Rapids AI
 

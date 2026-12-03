@@ -13,6 +13,7 @@
 - [syncsynchalt/illustrated-quic](https://github.com/syncsynchalt/illustrated-quic): The Illustrated QUIC Connection: Every byte explained <https://quic.xargs.org>
   - [cangSDARM/illustrate](https://github.com/cangSDARM/illustrate): illustrate QUIC, TLS 1.2, TLS 1.3, DTLS 中文翻译 <https://cangsdarm.github.io/illustrate/>
 - 🌟 [gh:SystemsApproach/book](https://github.com/SystemsApproach/book): Computer Networks: A Systems Approach -- Textbook <https://book.systemsapproach.org/>
+- [gh:SystemsApproach/7E](https://github.com/SystemsApproach/7E): Working draft for 7th Edition <https://7e.systemsapproach.org>
 
 ### Readings
 
@@ -166,6 +167,7 @@
 - [heiher/hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel): Tun2Socks (Linux/Android/BSD/macOS/iOS/Windows) (IPv4/IPv6/TCP/UDP)
 - [doxx/darkflare](https://github.com/doxx/darkflare): DarkFlare Firewall Piercing (TCP over CDN)
 - 🌟 [InterceptSuite/ProxyBridge](https://github.com/InterceptSuite/ProxyBridge): Proxifier Alternative to redirect any Windows/MacOS/Linux TCP and UDP traffic to HTTP/Socks5 proxy <https://interceptsuite.com/>
+- [gh:tinyproxy/tinyproxy](https://github.com/tinyproxy/tinyproxy): tinyproxy - a light-weight HTTP/HTTPS proxy daemon for POSIX operating systems
 
 ## DNS
 
@@ -223,6 +225,10 @@
 - [gh:vercel-labs/portless](https://github.com/vercel-labs/portless): Replace port numbers with stable, named .localhost URLs. For humans and agents. <https://port1355.dev>
 - [gh:NodePassProject/Nowhere](https://github.com/NodePassProject/Nowhere): Split-direction TLS / QUIC relay in Rust <https://nowhere.stdco.de>
 - [gh:hrimfaxi/tutuicmptunnel](https://github.com/hrimfaxi/tutuicmptunnel): A BPF-based, zero-MTU-overhead UDP-to-ICMP protocol morpher for hostile networks that discriminate against UDP.
+- [gh:jedisct1/dsvpn](https://github.com/jedisct1/dsvpn): A Dead Simple VPN.
+  - TCP based
+- [gh:jedisct1/twice](https://github.com/jedisct1/twice): A high-performance VPN.
+  - UDP based
 
 ### Warp
 

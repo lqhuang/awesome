@@ -17,6 +17,7 @@
 - [codeberg:shadow/SpywareWatchdog](https://codeberg.org/shadow/SpywareWatchdog): <https://spyware.neocities.org/>
 - [ZuckOff | Camera glasses detector](https://zuckoff.app/): ZuckOff listens for the Bluetooth advertisements camera glasses emit and tells you when a lens is in the room. Everything stays on your phone.
   - > Camera glasses announce themselves over Bluetooth. ZuckOff listens for that and tells you when Ray-Ban Meta, Oakley Meta, Snap Spectacles or similar hardware is nearby. Nothing leaves your phone and there is no account.
+- [Firefox tips - SS64.com](https://ss64.com/tools/firefox.html)
 
 ## Tools
 
@@ -110,6 +111,8 @@ Just improve current browser
   - [Chrome](https://chromewebstore.google.com/detail/jshelter/ammoloihpcbognfddfjcljgembpibcmb)
 - [zero-peak/ZeroOmega](https://github.com/zero-peak/ZeroOmega): Manage and switch between multiple proxies quickly & easily.
   - [Chrome](https://chromewebstore.google.com/detail/proxy-switchyomega-3-zero/pfnededegaaopdmhkdmcofjmoldfiped)
+- [gh:SukkaW/location-guard-ng](https://github.com/SukkaW/location-guard-ng): A UserScript that hide/spoof your geographic location from websites. <https://location-guard-ng.skk.moe>
+- [gh:censortracker/censortracker](https://github.com/censortracker/censortracker): Censor Tracker is a censorship circumvention extension for Google Chrome and Mozilla Firefox. <https://censortracker.org/>
 
 Firefox Only
 

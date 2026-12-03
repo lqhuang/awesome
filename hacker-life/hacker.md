@@ -135,6 +135,7 @@
 - [azukaar/Cosmos-Server](https://github.com/azukaar/Cosmos-Server): ☁️ The Most Secure and Easy Selfhosted Home Server. Take control of your data and privacy without sacrificing security and stability (Authentication, anti-DDOS, anti-bot) <https://cosmos-cloud.io>
 - [gh:raspberrypi/documentation](https://github.com/raspberrypi/documentation): The official documentation for Raspberry Pi computers and microcontrollers <https://raspberrypi.com/documentation>
 - [gh:algotao/pidoc-site-zhcn](https://github.com/algotao/pidoc-site-zhcn): Raspberry Pi 树莓派中文版文档 <https://pidoc.cn/>
+- [gh:lucaslorentz/caddy-docker-proxy](https://github.com/lucaslorentz/caddy-docker-proxy): Caddy as a reverse proxy for Docker
 
 ### Cases / Setup
 
@@ -149,6 +150,8 @@
 - [geerlingguy/mini-rack](https://github.com/geerlingguy/mini-rack): Miniature rack builds, for portable or compact Homelabs. <http://mini-rack.jeffgeerling.com/>
 - [Home Network Overview | Aleksey Shipilёv](https://shipilev.net/labs/network-de/): Oh God, That Escalated Quickly
 - [gh:theepicsaxguy/homelab](https://github.com/theepicsaxguy/homelab): Over-Engineered GitOps Homelab
+- [gh:Skywt2003/homelab](https://github.com/Skywt2003/homelab): Configuration for services running on the `lab` host.
+  - [My HomeLab Setup, Part 1: Infrastructure - Blog](https://skywt.net/blog/my-homelab-1-infra)
 
 ### Admin
 
@@ -333,6 +336,10 @@
 - [yoshi389111/github-profile-3d-contrib](https://github.com/yoshi389111/github-profile-3d-contrib): This GitHub Action creates a GitHub contribution calendar on a 3D profile image.
 - [A system to organise your life • Johnny.Decimal](https://johnnydecimal.com/10-19-concepts/11-core/11.01-introduction/): Johnny.Decimal is a system to organise your life. Find things, quickly, with more confidence, and less stress. It's free to use and the concepts are the same at home or work.
   - ???
+- [Cushion — Peace of mind for freelancers](https://cushionapp.com/): Finally know if you’re on track—without spreadsheets, guesswork, or end-of-year surprises.
+- [Tim · Time Tracker for macOS](https://tim.neat.software/): Simple, straightforward time tracking. See time right in the menu bar and control it with keyboard shortcuts. Powerful reporting and time editing capabilities. Export data to multiple formats. Tim puts you in full control of organizing your time with…
+- [Billy · Invoice Manager overviewe-invoicedata-autonomycustomization](https://usebilly.app/en): A tool crafted with love for all the freelancers and small businesses that want their bureaucracy to be a little more organized and beautiful.
+- [Time tracking for freelancers & small teams | timedat](https://timedat.app/): Track billable hours across clients and projects. Simple, fast, built for freelancers.
 
 ## ESL
 

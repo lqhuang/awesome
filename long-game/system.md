@@ -69,6 +69,7 @@
 - [The Deadlock Empire](https://deadlockempire.github.io/): Slay dragons, learn concurrency! Play the cunning Scheduler, exploit flawed programs and defeat the armies of the Parallel Wizard.
 - [Data Compression Explained](https://mattmahoney.net/dc/dce.html): This book is for the reader who wants to understand how data compression works, or who wants to write data compression software.
 - [TCP Congestion Control: A Systems Approach](https://tcpcc.systemsapproach.org/): A book by Peterson, Brakmo, and Davie
+- [gh:ianw/bottomupcs](https://github.com/ianw/bottomupcs): Bottom Up Computer Science <https://www.bottomupcs.com>
 
 ## Compiler
 

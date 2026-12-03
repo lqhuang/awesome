@@ -152,3 +152,6 @@
   - P is currently being used extensively inside Amazon (AWS) for analysis of complex distributed systems.
   - P as a thinking tool: Writing formal specifications in P forces developers to think about their system design rigorously, and in turn helped in bridging gaps in their understanding of the system. A large fraction of the bugs can be eliminated in the process of writing specifications itself!
   - case: [deepseek-ai/3FS - P specifications](https://github.com/deepseek-ai/3FS/tree/main/specs)
+- [gh:aidenybai/tla-ts](https://github.com/aidenybai/tla-ts): A TLA+ interpreter and model checker in TypeScript <https://tla-ts.com/>
+- [gh:tlaplus/tlapm](https://github.com/tlaplus/tlapm): The TLA⁺ Proof Manager <https://proofs.tlapl.us/>
+- [gh:apalache-mc/apalache](https://github.com/apalache-mc/apalache): APALACHE: symbolic model checker for TLA+ and Quint <https://apalache-mc.org/>

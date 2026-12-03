@@ -126,6 +126,7 @@
 - [tstyche/tstyche](https://github.com/tstyche/tstyche): Everything You Need for Type Testing. <https://tstyche.org>
 - [sinonjs/sinon](https://github.com/sinonjs/sinon): Test spies, stubs and mocks for JavaScript. <https://sinonjs.org/>
 - [sinonjs/fake-timers](https://github.com/sinonjs/fake-timers): Fake setTimeout and friends (collectively known as "timers"). Useful in your JavaScript tests. Extracted from Sinon.JS
+- 🌟 [gh:bcoe/c8](https://github.com/bcoe/c8): output coverage reports using Node.js' built in coverage
 
 Fake Data
 

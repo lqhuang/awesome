@@ -60,6 +60,7 @@
 - [gh:openrewrite/rewrite](https://github.com/openrewrite/rewrite): Automated mass refactoring of source code. <https://docs.openrewrite.org>
 - [gh:scarf005/pkgi](https://github.com/scarf005/pkgi): Find package-manager commands for shared libraries and build dependencies.
   - Yeah. It would be extremely useful to find shared libraries!
+- [Million Review](https://review.million.dev/): Review GitHub pull requests, fast.
 
 ### Misc linters / formatters
 

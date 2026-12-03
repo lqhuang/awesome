@@ -190,6 +190,7 @@ Templates
   - [Colin-b/pytest_httpx](https://github.com/Colin-b/pytest_httpx): pytest fixture to mock HTTPX <https://colin-b.github.io/pytest_httpx/>
   - [vberlier/pytest-insta](https://github.com/vberlier/pytest-insta): A practical snapshot testing plugin for pytest.
   - [craigahobbs/unittest-parallel](https://github.com/craigahobbs/unittest-parallel): Parallel unit test runner for Python with coverage support
+  - 🌟 [gh:Quansight-Labs/pytest-run-parallel](https://github.com/Quansight-Labs/pytest-run-parallel): A simple pytest plugin to run tests concurrently
 - Coverage
   - [plasma-umass/slipcover](https://github.com/plasma-umass/slipcover): Near Zero-Overhead Python Code Coverage
   - [econchick/interrogate](https://github.com/econchick/interrogate): Explain yourself! Interrogate a codebase for docstring coverage. <https://interrogate.readthedocs.io>
@@ -444,6 +445,7 @@ Django
 - [gh:kitware-resonant/django-s3-file-field](https://github.com/kitware-resonant/django-s3-file-field): A Django FileField whose uploads send file content straight from the client to AWS S3 or MinIO, never through the Django server.
 - [huynguyengl99/chanx](https://github.com/huynguyengl99/chanx): A batteries-included WebSocket framework for Django Channels, FastAPI, and ASGI-based applications.
 - [efe/yesglot](https://github.com/efe/yesglot): LLM-powered Django translations ✨ Just call me "python manage.py translatemessages" <https://pypi.org/project/yesglot/>
+- [gh:vitalik/django-ninja](https://github.com/vitalik/django-ninja): 💨 Fast, Async-ready, Openapi, type hints based framework for building APIs <https://django-ninja.dev>
 
 FastAPI
 
@@ -538,6 +540,7 @@ FastAPI
 - [sybrenjansen/mpire](https://github.com/sybrenjansen/mpire): A Python package for easy multiprocessing, but faster than multiprocessing
 - [pyper-dev/pyper](https://github.com/pyper-dev/pyper): Concurrent Python made simple
 - [omnilib/aiomultiprocess](https://github.com/omnilib/aiomultiprocess): Take a modern Python codebase to the next level of performance. <https://aiomultiprocess.omnilib.dev>
+- [gh:joblib/threadpoolctl](https://github.com/joblib/threadpoolctl): Python helpers to limit the number of threads used in native libraries that handle their own internal threadpool (BLAS and OpenMP implementations)
 
 ### High-level data structures
 

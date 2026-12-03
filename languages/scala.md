@@ -267,6 +267,7 @@
   - Could we also support npm and pypi 🤔
 - [gh:elide-dev/madura](https://github.com/elide-dev/madura): smol universal java toolchain
 - [gh:retronym/scala-analyzer-compat-demo](https://github.com/retronym/scala-analyzer-compat-demo): Source/binary compat of Analyzer interactions across scala/scala#11306 variants
+- [gh:brunoborges/jlib-inspector](https://github.com/brunoborges/jlib-inspector): Runtime Library Intelligence for Production JVMs <https://brunoborges.github.io/jlib-inspector/>
 
 ## Cross platforms
 
@@ -329,6 +330,7 @@ Do a benchmark (for final size while using Scala Native)?
 - [gh:reactivecore/kreuzberg](https://github.com/reactivecore/kreuzberg): ScalaJS Component System
 - [gh:scalajs-io/nodejs](https://github.com/scalajs-io/nodejs): This project provides Scala.js type-safe bindings for Node.js (current) v8.7.0 and LTS v6.11.4 APIs. The platform supports MEAN (MongoDB, Express, AngularJs, NodeJS), Cassandra, MySQL and many other npm projects.
 - [gh:stanch/reftree](https://github.com/stanch/reftree): Automatically generated diagrams and animations for Scala data structures <http://stanch.github.io/reftree/>
+- [gh:es-meta/esmeta](https://github.com/es-meta/esmeta): ECMAScript Specification (ECMA-262) Metalanguage <https://es-meta.github.io/playground/>
 
 ### JVM
 
@@ -420,6 +422,8 @@ Do a benchmark (for final size while using Scala Native)?
 - [gh:iRevive/union-derivation](https://github.com/iRevive/union-derivation): A micro-library to derive a typeclass for Scala 3 Union types.
 - [gh:kubuszok/pipez](https://github.com/kubuszok/pipez): Generate type mappers for your own type class
 - [gh:Katrix/perspective](https://github.com/Katrix/perspective): Higher kinded data in Scala <https://perspective.katsstuff.net/>
+- [gh:kubuszok/refined-compat](https://github.com/kubuszok/refined-compat): Scala Refined types macros ported to Scala 3
+- [gh:kubuszok/scala-newtype-compat](https://github.com/kubuszok/scala-newtype-compat): Scala compiler plugin to let you use Scala Newtype on Scala 3
 
 ### Formal verification
 
@@ -451,6 +455,7 @@ Do a benchmark (for final size while using Scala Native)?
 - [gh:bishabosha/scala-object-notation](https://github.com/bishabosha/scala-object-notation): SCON files use Scala's syntax to format data
 - 🌟 [gh:ghostdogpr/proteus](https://github.com/ghostdogpr/proteus): Code-first Protobuf and gRPC library for Scala <https://ghostdogpr.github.io/proteus/>
 - [gh:kubuszok/kindlings](https://github.com/kubuszok/kindlings): Hearth fire starter
+- [gh:halotukozak-com/mcodec](https://github.com/halotukozak-com/mcodec): mcodec - GenCodec-style serialization for Scala 3, built on M&DE <https://mcodec.halotukozak.com/>
 
 ### Logging and Observability
 
