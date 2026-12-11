@@ -341,6 +341,11 @@ And modern is here now.
 - [gh:zeux/pugixml](https://github.com/zeux/pugixml): Light-weight, simple and fast XML parser for C++ with XPath support <http://pugixml.org/>
 - [gh:libexpat/libexpat](https://github.com/libexpat/libexpat): 🌿 Fast streaming XML parser written in C99 with >90% test coverage; moved from SourceForge to GitHub <https://libexpat.github.io/>
   - [`libexpat` now funded by the City of Munich for up to 6 months | Hartwork Blog](https://blog.hartwork.org/posts/libexpat-city-of-munich-open-source-sabbatical/)
+- [gh:marzer/tomlplusplus](https://github.com/marzer/tomlplusplus): Header-only TOML config file parser and serializer for C++17. <https://marzer.github.io/tomlplusplus/>
+- [gh:jasnell/pomodoro](https://github.com/jasnell/pomodoro): A fast, event-based TOML parser for Node.js
+- [gh:nanopb/nanopb](https://github.com/nanopb/nanopb): Protocol Buffers with small code size <https://jpa.kapsi.fi/nanopb/>
+- [gh:mapbox/protozero](https://github.com/mapbox/protozero): Minimalist protocol buffer decoder and encoder in C++
+- [gh:woven-by-toyota/wolaz-protobuf](https://github.com/woven-by-toyota/wolaz-protobuf): Google Protobuf protoc plugin for lazy view C++ codecs
 
 ### String
 

@@ -223,6 +223,7 @@ Exporters
 - [kasd/texporter](https://github.com/kasd/texporter): texporter is a lightweight, high-performance eBPF-based network traffic exporter for Prometheus.
 - [michael-doubez/filestat_exporter](https://github.com/michael-doubez/filestat_exporter): Prometheus exporter gathering metrics about file size, modification time and other stats
 - [ncabatoff/process-exporter](https://github.com/ncabatoff/process-exporter): Prometheus exporter that mines /proc to report on selected processes
+- [gh:EnterpriseDB/icebergexporter](https://github.com/EnterpriseDB/icebergexporter): An OpenTelemetry Collector exporter that writes traces, logs, and metrics as Parquet files to S3-compatible storage, optionally managed by an Iceberg REST catalog.
 
 OpenTelemetry
 

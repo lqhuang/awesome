@@ -362,6 +362,7 @@ Genius!
   - `@pierre/trees`
 - [jamiebuilds/tinykeys](https://github.com/jamiebuilds/tinykeys): A tiny (~400 B) & modern library for keybindings. <https://jamiebuilds.github.io/tinykeys/>
 - [Drawesome](https://benji.org/drawesome): Drawing toolbar for React
+- [gh:arturbien/ramka](https://github.com/arturbien/ramka): The lightbox for React. Unstyled, accessible primitives built on native scrolling and view transitions. Morph, swipe, zoom, and pull-to-dismiss, all out of the box. <https://ramka.dev>
 
 List
 
@@ -740,6 +741,7 @@ Liquid Glass
 - 🌟 [rdev/liquid-glass-react](https://github.com/rdev/liquid-glass-react): Apple's Liquid Glass effect for React
 - [Liquid Glass in the Browser](https://kube.io/blog/liquid-glass-css-svg): Explore how to recreate Apple's stunning Liquid Glass effect using CSS, SVG Displacement Maps, and refraction calculations.
 - [gh:nkzw-tech/liquid-glass](https://github.com/nkzw-tech/liquid-glass): Apple's Liquid Glass effect for React
+- [gh:0kzh/glisse](https://github.com/0kzh/glisse): iOS 26 Liquid Glass for the web <https://glisse.kelvinzhang.com>
 
 ## Functional libraries
 
@@ -1033,6 +1035,7 @@ Shaders
 - [paper-design/shaders](https://github.com/paper-design/shaders): Zero-dependency canvas shaders that can be installed from npm or designed in Paper <https://paper.design>
 - [Pryzm](https://pryzm.design/): Background & Visual Studio for Designers
   - > Pryzm is a visual studio for designers. Create original backgrounds and textures for your websites, templates, and designs in seconds, right in your browser.
+- [Light cone · a light painting that listens](https://light-cone-three.vercel.app/): A 3D light painting that pulses to your music. Drop a track, turn the object with your mouse, zoom in and recolour it. Everything runs in your browser; your audio never leaves your device.
 
 Study cases
 

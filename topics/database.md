@@ -274,6 +274,7 @@ Misc
   - `faiss`
 - 🌟 [cwida/duckpgq-extension](https://github.com/cwida/duckpgq-extension): DuckDB extension that adds support for SQL/PGQ and graph algorithms <https://duckpgq.org>
 - [sirius-db/sirius](https://github.com/sirius-db/sirius): Sirius is a GPU-native SQL engine. It plugs into existing databases such as DuckDB via the standard Substrait query format, requiring no query rewrites or major system changes.
+- [gh:openivm/openivm](https://github.com/openivm/openivm): Incremental View Maintenance on DuckDB <https://openivm.org>
 
 ## DBA
 

@@ -323,6 +323,7 @@ General problems
 - [gh:TensorLean/TensorLean](https://github.com/TensorLean/TensorLean): Formal verification framework for NVIDIA GPU kernels at the PTX level. <https://tensorlean.ai>
 - [gh:hao-ai-lab/vstack](https://github.com/hao-ai-lab/vstack): Formal verification workflow and skill stack for coding agents (TLA+, Z3, Apalache, TLAPS)
 - [gh:mlc-ai/tx-verify](https://github.com/mlc-ai/tx-verify): TxVerify verifies compiled production GPU kernels by splitting the conditions a proof rests on into two parts.
+- [gh:praveenperera/warpspec](https://github.com/praveenperera/warpspec): Early alpha GPU and multi-core CPU explicit-state model checker for TLA+, compiled from spec to Rust and PTX
 
 ## Specific Topics
 

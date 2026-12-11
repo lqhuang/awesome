@@ -177,3 +177,4 @@ CJK
 - [Anyway.Fonts · 中文字体预览、缺字检测与字体对比工具](https://anyway.fm/fonts/): 使用 Anyway.Fonts 在线预览电脑里安装的中文字体，检测生僻字、繁体字是否缺字，通过标题、正文等样张查看排版效果，并排、逐行或叠加比较不同字体。免费使用，无需安装
 - [Type Case — A free font manager for macOS](https://typecase.app/): Type Case is a free font manager for macOS. Add source folders, activate fonts, and organize collections.
 - [gh:sxzz/hanji](https://github.com/sxzz/hanji): 一字之間，照見五地字形 <https://hanji.sxzz.moe>
+- 🌟 [gh:tiqian-cjk/tiqian](https://github.com/tiqian-cjk/tiqian): 提椠 Tíqiàn is a CJK paragraph composer.

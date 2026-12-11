@@ -208,6 +208,7 @@
 - `@zenbu-labs/pixel`: A library for building graphical applications in the terminal
   - [gh:zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser): A real browser inside your terminal <https://terminal-browser.com>
   - [gh:zenbu-labs/terminal-code](https://github.com/zenbu-labs/terminal-code): VS Code in the terminal <https://terminal-code.com>
+- [gh:zellij-org/zellij](https://github.com/zellij-org/zellij): A terminal workspace with batteries included <https://zellij.dev>
 
 ## Monitor
 

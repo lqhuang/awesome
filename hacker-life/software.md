@@ -190,6 +190,8 @@ I use [Vitals](https://vitalsmac.com/) now.
 - [gh:the-ora/browser](https://github.com/the-ora/browser): Less noise, more browsing. <https://orabrowser.com/>
 - [gh:ResistanceTo/MiniWatts](https://github.com/ResistanceTo/MiniWatts): An iPhone battery, charging and thermal instrument built on private iOS APIs — real charger watts, what actually reaches the cell, all 30 temperature sensors, and the USB-PD handshake.
 - [gh:fif7y/dimble](https://github.com/fif7y/dimble): A calm menu bar, done the native way. Hides the icons you don't need until you do. <https://dimble.fif7y.com>
+- 🌟 [gh:scrod/nv](https://github.com/scrod/nv): Notational Velocity: modeless, mouseless Mac OS X note-taking application <http://notational.net>
+  - GPL-3.0
 
 ### Free / Paid
 

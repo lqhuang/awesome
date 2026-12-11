@@ -81,6 +81,8 @@
 
 - [marcinzh/effect-zoo](https://github.com/marcinzh/effect-zoo): Effect Zoo for Scala
 - [nokia/stm-benchmark](https://github.com/nokia/stm-benchmark): Benchmarks for software transactional memory (STM) implementations on the JVM
+- [gh:WojciechMazur/scala-microbench-harness](https://github.com/WojciechMazur/scala-microbench-harness): Scala Multi Platform reimplementation of Java Microbenchmark Harness (JMH)
+- [gh:WojciechMazur/native-harmony](https://github.com/WojciechMazur/native-harmony): Optional JDK packages for Scala Native, ported from Apache Harmony
 
 ## Toolchains
 
@@ -517,6 +519,7 @@ Tracing and OpenTelemetry
 ### Web
 
 - [jwt-scala/jwt-scala](https://github.com/jwt-scala/jwt-scala): JWT support for Scala. Bonus extensions for Play, Play JSON, Json4s, Circe, uPickle, Spray and Argonaut <https://jwt-scala.github.io/jwt-scala/>
+- [gh:vlovgr/jots](https://github.com/vlovgr/jots): Functional JWTs for Scala <https://vlovgr.github.io/jots>
 - [creativescala/krop](https://github.com/creativescala/krop): A simple and functional web service library <http://www.creativescala.org/krop/>
 - [eikek/htmx4s](https://github.com/eikek/htmx4s): Scala (3) library aiming to make working with htmx more convenient.
 - [sake92/openapi4s](https://github.com/sake92/openapi4s): openapi4s
@@ -626,6 +629,7 @@ Tracing and OpenTelemetry
 - [MagentaJohn/FlicFlac](https://github.com/MagentaJohn/FlicFlac): Preparing for AI on FLY.IO
 - [jpablo/graph-explorer](https://github.com/jpablo/graph-explorer): Explore graphs in a visual way <https://graph-explorer.net>
 - [gh:VirtusLab/orca](https://github.com/VirtusLab/orca): Deterministic, AI-driven development flows.
+- [gh:kubuszok/arch4s](https://github.com/kubuszok/arch4s): Verify Scala code architecture by its TASTy inspection <https://arch4s.readthedocs.io>
 
 ## Frameworks
 

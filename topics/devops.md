@@ -102,6 +102,8 @@
 - [gh:sql-formatter-org/sql-formatter](https://github.com/sql-formatter-org/sql-formatter): A whitespace formatter for different query languages <https://sql-formatter-org.github.io/sql-formatter/>
 - [gh:jdx/jactionlint](https://github.com/jdx/jactionlint): Static checker for GitHub Actions workflow files <https://jactionlint.jdx.dev>
 - 🌟 [gh:awslabs/git-secrets](https://github.com/awslabs/git-secrets): Prevents you from committing secrets and credentials into git repositories
+- [gh:dmno-dev/varlock](https://github.com/dmno-dev/varlock): AI-safe .env files: Schemas for agents, Secrets for humans. <https://varlock.dev>
+- [gh:quarylabs/sqruff](https://github.com/quarylabs/sqruff): Fast SQL formatter/linter <https://playground.quary.dev/docs>
 
 ### Reproducibility
 
@@ -166,6 +168,9 @@
 - [NVIDIA/bluebazel](https://github.com/NVIDIA/bluebazel): Blue Bazel: A vscode extension for bazel building, running, and testing with UI
 - [salesforce-misc/bazelrc-lsp](https://github.com/salesforce-misc/bazelrc-lsp): bazelrc Language Server
 - [gh:trunk-io/bazel-action](https://github.com/trunk-io/bazel-action): A GitHub Action for computing, uploading, and testing bazel impacted targets
+- [gh:google/abfs](https://github.com/google/abfs): Another Build File Service (ABFS) speeds up the checkouts and builds of large code repositories.
+  - [gh:google/abfs-casfs](https://github.com/google/abfs-casfs): CASFS is a Linux file system in which files and directories are identified by the hash of their content, using the Git object model (SHA-1).
+  - [gh:google/ninja-go](https://github.com/google/ninja-go): Ninja-go was built as part of the ABFS (Another Build File Service) ecosystem.
 
 #### Rules
 

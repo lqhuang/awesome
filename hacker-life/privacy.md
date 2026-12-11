@@ -113,6 +113,7 @@ Just improve current browser
   - [Chrome](https://chromewebstore.google.com/detail/proxy-switchyomega-3-zero/pfnededegaaopdmhkdmcofjmoldfiped)
 - [gh:SukkaW/location-guard-ng](https://github.com/SukkaW/location-guard-ng): A UserScript that hide/spoof your geographic location from websites. <https://location-guard-ng.skk.moe>
 - [gh:censortracker/censortracker](https://github.com/censortracker/censortracker): Censor Tracker is a censorship circumvention extension for Google Chrome and Mozilla Firefox. <https://censortracker.org/>
+- [gh:ghostery/ghostery-extension](https://github.com/ghostery/ghostery-extension): Ghostery Browser Extension for Firefox, Chrome, Opera, Edge and Safari
 
 Firefox Only
 

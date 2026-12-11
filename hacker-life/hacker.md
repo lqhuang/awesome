@@ -67,6 +67,7 @@
 - [gh:littledivy/dgit](https://github.com/littledivy/dgit): Git forge on Durable Objects <https://git.littledivy.com>
 - [gh:tobi/walgit](https://github.com/tobi/walgit): a git server that is one binary in front of an object store
 - 🌟 [gh:git-bug/git-bug](https://github.com/git-bug/git-bug): Distributed, offline-first bug tracker integrated in git
+- [gh:release-engineering/dist-git](https://github.com/release-engineering/dist-git): DistGit provides home for linux distribution packages.
 
 ### Code as Graph
 
@@ -120,6 +121,8 @@
 - 🌟 [gh:rsms/graphviz](https://github.com/rsms/graphviz): Graphviz web app <https://rsms.me/graphviz/>
 - [gh:clientIO/joint](https://github.com/clientIO/joint): A proven SVG-based JavaScript diagramming library powering exceptional UIs <https://jointjs.com>
 - 🌟 [gh:obsidianmd/pele](https://github.com/obsidianmd/pele): Renders Mermaid diagrams faster than you'd run from a volcano! 🌋 <https://pele.run>
+- [gh:ghostdogpr/wiremap](https://github.com/ghostdogpr/wiremap): A map of your system and how it evolves, maintained by an agent <https://ghostdogpr.github.io/wiremap/>
+  - [Code Is Cheap, Bad Architecture Is Not: Introducing Wiremap](https://blog.pierre-ricadat.com/introducing-wiremap/): Wiremap is a map of your system's architecture that your agent writes from the code and keeps up to date.
 
 ## Homelab
 
@@ -266,6 +269,7 @@
 - 🌟 [restic/restic](https://github.com/restic/restic): Fast, secure, efficient backup program <https://restic.net>
 - 🌟 [syncthing/syncthing](https://github.com/syncthing/syncthing): Open Source Continuous File Synchronization <https://forum.syncthing.net>
 - [AkashRajpurohit/git-sync](https://github.com/AkashRajpurohit/git-sync): 🔄 A simple tool to backup and sync your git repositories <https://github.com/AkashRajpurohit/git-sync/wiki>
+- 🌟 [gh:truenas/truenas-proxmox-plugin](https://github.com/truenas/truenas-proxmox-plugin): For providing seamless block storage to PVE
 
 ## HomeKit / IoT
 
